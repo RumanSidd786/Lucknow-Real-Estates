@@ -1,4 +1,4 @@
-# Khurram Estates — Static Vite Site
+# Lucknow Real Estates — Static Vite Site
 
 Premium real estate landing page for Khurram Estates, Lucknow.
 
